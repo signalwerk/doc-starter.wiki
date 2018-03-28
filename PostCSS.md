@@ -12,9 +12,7 @@ npm install postcss-functions --save
 ```
 
 
-
-
-
+```
 const postCssCalc = require('postcss-calc');
 const postCssNext = require('postcss-cssnext');
 const postCssNested = require('postcss-nested');
@@ -23,4 +21,5 @@ const postCssImport = require('postcss-import');
 const postCssForLoop = require('postcss-for');
 const postCssMixins = require('postcss-mixins');
 const postCssFunctions = require('postcss-functions');
+```
 
