@@ -1,6 +1,7 @@
 ## PostCSS install
 
 ```
+npm install require-no-cache --save
 npm install postcss-calc --save
 npm install postcss-cssnext --save
 npm install postcss-nested --save
